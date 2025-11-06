@@ -12,7 +12,7 @@
         {
             get
             {
-                return FirstName + " " + LastName;
+                return LastName + " " + FirstName;
             }
         }
 

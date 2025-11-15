@@ -37,7 +37,7 @@ namespace Pop_Andrei_Lab2.Pages.Books
             }
             ViewData["PublisherID"] = new SelectList(_context.Set<Publisher>(), "ID", "PublisherName"); // populeaza dropdown-ul pentru Publisher
             ViewData["AuthorID"] = new SelectList(_context.Set<Author>(), "ID", "FullName"); // populeaza dropdown-ul pentru Author
-            return Page();
+          
 
             Book = book;
             return Page();

@@ -1,4 +1,6 @@
-﻿namespace Pop_Andrei_Lab2.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace Pop_Andrei_Lab2.Models
 {
     public class Author
     {
@@ -6,8 +8,10 @@
         public string FirstName { get; set; }
         public string LastName { get; set; }
 
+        [Display(Name = "Full Name")]
+
         // Proprietate de navigare (Un Autor -> Multe Cărți)
-        public ICollection<Book>? Books { get; set; }
+       
         public string FullName // proprietate read-only pentru a obține numele complet al autorului
         {
             get
@@ -15,7 +19,7 @@
                 return LastName + " " + FirstName;
             }
         }
-
+        public ICollection<Book>? Books { get; set; }
 
     }
 }
